@@ -1,0 +1,26 @@
+.skill-card {
+  padding: 1.6rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(46, 230, 214, 0.4);
+}
+
+.skill-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(139, 108, 252, 0.25), rgba(46, 230, 214, 0.15));
+  color: var(--cyan);
+  font-size: 1.15rem;
+}
+
+.skill-title {
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}

@@ -1,0 +1,19 @@
+.footer {
+  border-top: 1px solid var(--glass-border);
+  margin-top: 2rem;
+}
+
+.footer-text {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  font-family: var(--font-mono);
+}
+
+.footer-top {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.footer-top:hover { color: var(--cyan); }

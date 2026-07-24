@@ -1,0 +1,19 @@
+<section id="skills" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">Skills</span>
+    <h2 class="section-title mt-2">Technical toolkit</h2>
+    <p class="section-sub">The languages, frameworks and tools I use to ship full-stack applications.</p>
+
+    <div class="row g-4 mt-2">
+      <div class="col-12 col-sm-6 col-lg-3" *ngFor="let g of groups">
+        <div class="glass skill-card h-100">
+          <div class="skill-icon"><i [class]="g.icon"></i></div>
+          <h3 class="skill-title">{{ g.title }}</h3>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <span class="chip" *ngFor="let item of g.items">{{ item }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

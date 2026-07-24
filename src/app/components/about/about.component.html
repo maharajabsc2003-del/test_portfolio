@@ -1,0 +1,35 @@
+<section id="about" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">About</span>
+    <h2 class="section-title mt-2">Who I am</h2>
+
+    <div class="row gy-4 mt-2 align-items-stretch">
+      <div class="col-12 col-lg-7">
+        <div class="glass p-4 p-md-5 h-100">
+          <p class="about-text">
+            I am a <strong>MERN Stack Developer</strong> with hands-on knowledge of MongoDB, Express.js, React.js
+            and Node.js. I completed my <strong>MCA</strong> and a dedicated MERN Stack Development course, and I'm
+            highly interested in full-stack web development — always improving my technical skills.
+          </p>
+          <p class="about-text">
+            I'm committed to contributing positively to any organization through dedication and consistent
+            performance, with hands-on internship experience building responsive, user-friendly interfaces and
+            connecting them to real backend APIs.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="row g-3 h-100">
+          <div class="col-6" *ngFor="let s of stats">
+            <div class="glass-strong stat-card">
+              <i [class]="s.icon"></i>
+              <div class="stat-value">{{ s.value }}</div>
+              <div class="stat-label">{{ s.label }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

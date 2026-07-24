@@ -1,0 +1,48 @@
+<section id="hero" class="hero-section">
+  <div class="blob blob-a"></div>
+  <div class="blob blob-b"></div>
+
+  <div class="container-xl">
+    <div class="row align-items-center gy-5">
+      <div class="col-12 col-lg-6">
+        <span class="eyebrow">MCA · MERN STACK DEVELOPER</span>
+        <h1 class="hero-title mt-2">Maharaja M</h1>
+        <p class="hero-lead">
+          I build full-stack web applications with <strong>MongoDB, Express.js, React.js &amp; Node.js</strong> —
+          turning ideas into responsive, user-friendly products from database to browser.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <a href="javascript:void(0)" class="btn-glow" (click)="scrollTo('projects')">
+            <i class="fa-solid fa-code"></i> View Projects
+          </a>
+          <a href="javascript:void(0)" class="btn-outline-glass" (click)="scrollTo('contact')">
+            <i class="fa-regular fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3 mt-4 socials">
+          <a href="https://github.com/maharajabsc2003-del" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/maharaja-m-a03600291" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:maharajabsc2003@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+          <a href="tel:+919952843976" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="terminal glass">
+          <div class="terminal-bar">
+            <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+            <span class="terminal-title">maharaja&#64;dev ~ portfolio</span>
+          </div>
+          <div class="terminal-body">
+            <div class="term-line" *ngFor="let line of displayedLines">
+              <div class="term-prompt"><span class="prompt-arrow">&gt;</span> {{ line.typedPrompt }}</div>
+              <div class="term-output" *ngIf="line.typedOutput">{{ line.typedOutput }}<span class="cursor" *ngIf="!line.done"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

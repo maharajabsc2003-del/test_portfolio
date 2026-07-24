@@ -1,0 +1,20 @@
+<section id="projects" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">Projects</span>
+    <h2 class="section-title mt-2">Things I've built</h2>
+    <p class="section-sub">Full-stack applications built end-to-end with the MERN stack.</p>
+
+    <div class="row g-4 mt-2">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let p of projects">
+        <div class="glass project-card h-100">
+          <div class="project-icon"><i [class]="p.icon"></i></div>
+          <h3 class="project-title">{{ p.title }}</h3>
+          <p class="project-desc">{{ p.desc }}</p>
+          <div class="d-flex flex-wrap gap-2 mt-auto pt-2">
+            <span class="chip" *ngFor="let t of p.tags">{{ t }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

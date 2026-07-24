@@ -1,0 +1,48 @@
+<section id="contact" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">Contact</span>
+    <h2 class="section-title mt-2">Let's build something</h2>
+    <p class="section-sub">Open to full-stack developer roles and freelance MERN projects. Reach out anytime.</p>
+
+    <div class="row g-4 mt-2">
+      <div class="col-12 col-lg-5">
+        <div class="glass p-4 p-md-5 h-100 d-flex flex-column gap-4">
+          <a *ngFor="let c of contactInfo" [href]="c.href" target="_blank" rel="noopener" class="contact-row">
+            <i [class]="c.icon"></i>
+            <span>{{ c.label }}</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-7">
+        <form class="glass p-4 p-md-5" [formGroup]="form" (ngSubmit)="onSubmit()">
+          <div class="mb-3">
+            <label class="form-label" for="name">Name</label>
+            <input id="name" type="text" class="form-control glass-input" formControlName="name" placeholder="Your name">
+            <small class="text-danger" *ngIf="form.get('name')?.touched && form.get('name')?.invalid">Name is required.</small>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="email">Email</label>
+            <input id="email" type="email" class="form-control glass-input" formControlName="email" placeholder="you@example.com">
+            <small class="text-danger" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">Enter a valid email.</small>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="message">Message</label>
+            <textarea id="message" rows="4" class="form-control glass-input" formControlName="message" placeholder="Tell me about your project or role..."></textarea>
+            <small class="text-danger" *ngIf="form.get('message')?.touched && form.get('message')?.invalid">Message is required.</small>
+          </div>
+
+          <button type="submit" class="btn-glow">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+
+          <p class="sent-note mt-3" *ngIf="submitted">
+            <i class="fa-solid fa-circle-check"></i> Your email app should now be open — thanks for reaching out!
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

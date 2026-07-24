@@ -1,0 +1,48 @@
+.timeline {
+  position: relative;
+  padding-left: 1.6rem;
+  border-left: 2px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -1.98rem;
+  top: 1.6rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 0 4px rgba(46, 230, 214, 0.18);
+}
+
+.timeline-card {
+  padding: 1.3rem 1.5rem;
+}
+
+.edu-degree {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.edu-school {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.edu-score {
+  font-family: var(--font-mono);
+  color: var(--amber);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 575.98px) {
+  .timeline { padding-left: 1.2rem; }
+  .timeline-dot { left: -1.55rem; }
+}

@@ -1,0 +1,20 @@
+<section id="education" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">Education</span>
+    <h2 class="section-title mt-2">Academic profile</h2>
+
+    <div class="timeline mt-4">
+      <div class="timeline-item" *ngFor="let t of timeline">
+        <div class="timeline-dot"></div>
+        <div class="glass timeline-card">
+          <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+            <h3 class="edu-degree">{{ t.degree }}</h3>
+            <span class="chip">{{ t.year }}</span>
+          </div>
+          <p class="edu-school mb-1">{{ t.school }}</p>
+          <p class="edu-score mb-0" *ngIf="t.score">{{ t.score }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

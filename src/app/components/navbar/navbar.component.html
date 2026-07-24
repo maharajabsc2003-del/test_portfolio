@@ -1,0 +1,29 @@
+<nav class="app-nav glass" [class.scrolled]="scrolled">
+  <div class="container-xl d-flex align-items-center justify-content-between py-2">
+    <a href="javascript:void(0)" class="brand" (click)="scrollTo('hero')">
+      <span class="brand-mark">M</span>
+      <span class="brand-text d-none d-sm-inline">Maharaja<span class="text-accent">.dev</span></span>
+    </a>
+
+    <ul class="nav-links d-none d-lg-flex">
+      <li *ngFor="let link of links">
+        <a href="javascript:void(0)" (click)="scrollTo(link.id)">{{ link.label }}</a>
+      </li>
+    </ul>
+
+    <a href="javascript:void(0)" class="btn-glow d-none d-lg-inline-flex" (click)="scrollTo('contact')">
+      <i class="fa-solid fa-paper-plane"></i> Hire Me
+    </a>
+
+    <button class="hamburger d-lg-none" (click)="toggleMenu()" [class.open]="menuOpen" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu glass-strong d-lg-none" *ngIf="menuOpen">
+    <a *ngFor="let link of links" href="javascript:void(0)" (click)="scrollTo(link.id)">{{ link.label }}</a>
+    <a href="javascript:void(0)" class="btn-glow mt-2" (click)="scrollTo('contact')">
+      <i class="fa-solid fa-paper-plane"></i> Hire Me
+    </a>
+  </div>
+</nav>

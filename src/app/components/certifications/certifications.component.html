@@ -1,0 +1,18 @@
+<section id="certifications" class="section-pad">
+  <div class="container-xl">
+    <span class="eyebrow">Certifications</span>
+    <h2 class="section-title mt-2">Credentials</h2>
+
+    <div class="row g-4 mt-2">
+      <div class="col-12 col-md-6" *ngFor="let c of certs">
+        <div class="glass cert-card h-100">
+          <i [class]="c.icon"></i>
+          <div>
+            <h3 class="cert-title">{{ c.title }}</h3>
+            <p class="cert-desc">{{ c.desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
